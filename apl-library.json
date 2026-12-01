@@ -1,0 +1,20 @@
+{
+  "name": "diskcache",
+  "package": "diskcache",
+  "version": "1.0.0",
+  "title": "مكتبة diskcache — تخزين مؤقت على القرص للغة APL",
+  "description": "تخزين مؤقت على القرص. كلمات عربية للغة APL تلف حزمة diskcache.",
+  "entry": "diskcache_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "diskcache"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "diskcache"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-diskcache"
+}
