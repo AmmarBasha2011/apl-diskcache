@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة diskcache للغة APL
 
 تخزين مؤقت على القرص. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diskcache`.
